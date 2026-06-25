@@ -1,0 +1,45 @@
+:root{
+  --header-bg: #1a1a1a;
+  --text: #ffffff;
+  --accent: #ff8c00;
+}
+
+.site-header{
+  background:var(--header-bg);
+  box-shadow:0 2px 8px rgba(255,140,0,0.15);
+  padding:0 16px;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.header-inner{
+  max-width:1200px;
+  margin:0 auto;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  height:64px;
+}
+
+.logo{
+  text-decoration:none;
+  font-size:1.25rem;
+  font-weight:700;
+  color:var(--accent);
+}
+
+.nav-links{display:flex;gap:24px;align-items:center}
+.nav-link{color:var(--text);text-decoration:none;font-weight:500;transition:color .15s}
+.nav-link:hover{color:var(--accent)}
+
+.cart-btn{
+  background:var(--accent);
+  color:#000;
+  border:0;
+  padding:8px 16px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+.cart-btn:hover{background:#e67e00}
